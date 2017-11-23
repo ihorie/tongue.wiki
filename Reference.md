@@ -1,7 +1,7 @@
-Table of Contents
+## Table of Contents
 
-1. Overview
-2. Builtin commands
+1. [Overview](#overview)
+2. [Builtin commands](#builtin-commands)
 
 ## Overview
 This text is a brief description of the features that are present in the Tongue shell
